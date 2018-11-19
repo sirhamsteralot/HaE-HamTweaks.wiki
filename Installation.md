@@ -1,3 +1,5 @@
+[Installation video](https://www.youtube.com/watch?v=8CbdkLXA-Z0)
+
 1. Make sure you have installed the plugincore [here](https://github.com/sirhamsteralot/HaE-PluginCore/wiki/Installation)
 2. Download the latest release of this plugin from [releases page](https://github.com/sirhamsteralot/HaE-HamTweaks/releases)
 3. Extract Zip to whateverspaceengineersisinstalledin/Bin64/Plugins (create the Plugins folder if it doesnt exist). You can find where SE is installed by Going to Steam -> right click Space engineers -> properties -> Local files -> browse local files.
